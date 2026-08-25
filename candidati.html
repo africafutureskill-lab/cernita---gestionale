@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Per i candidati — Cernita</title>
+<meta name="description" content="Scopri le posizioni aperte seguite da Cernita e candidati o invia la tua candidatura spontanea.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <nav class="wrap nav">
+    <a href="index.html" class="logo">CERNITA<span>Ricerca &amp; Selezione</span></a>
+    <ul class="nav-links">
+      <li><a href="chi-siamo.html">Chi siamo</a></li>
+      <li><a href="servizi.html">Servizi</a></li>
+      <li><a href="aziende.html">Per le aziende</a></li>
+      <li><a href="candidati.html" aria-current="page">Per i candidati</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contatti.html" class="btn btn-ghost">Contattaci</a>
+      <button class="nav-toggle" aria-label="Apri il menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-head">
+    <div class="wrap">
+      <span class="breadcrumb"><a href="index.html">Home</a> / Per i candidati</span>
+      <h1>Le posizioni aperte, senza giri di parole.</h1>
+      <p class="desc">Consulta le ricerche attive o invia una candidatura spontanea: entrerà nel nostro archivio e verrà valutata per le posizioni future compatibili con il tuo profilo.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+
+      <div class="filters">
+        <button class="filter-chip active" data-filter="tutti">Tutti i settori</button>
+        <button class="filter-chip" data-filter="industria">Industria</button>
+        <button class="filter-chip" data-filter="retail">Retail</button>
+        <button class="filter-chip" data-filter="tech">Tecnologia</button>
+        <button class="filter-chip" data-filter="servizi">Servizi professionali</button>
+      </div>
+
+      <table class="job-table">
+        <thead>
+          <tr><th>Rif.</th><th>Ruolo</th><th>Sede</th><th>Settore</th><th>Contratto</th></tr>
+        </thead>
+        <tbody>
+          <tr data-sector="industria">
+            <td class="code">CN-241</td>
+            <td class="role">Plant Manager</td>
+            <td>Modena</td>
+            <td><span class="tag">Industria</span></td>
+            <td>Tempo indeterminato</td>
+          </tr>
+          <tr data-sector="tech">
+            <td class="code">CN-238</td>
+            <td class="role">IT Project Manager</td>
+            <td>Bologna / ibrido</td>
+            <td><span class="tag">Tecnologia</span></td>
+            <td>Tempo indeterminato</td>
+          </tr>
+          <tr data-sector="retail">
+            <td class="code">CN-235</td>
+            <td class="role">Area Manager Retail</td>
+            <td>Milano</td>
+            <td><span class="tag">Retail</span></td>
+            <td>Tempo indeterminato</td>
+          </tr>
+          <tr data-sector="servizi">
+            <td class="code">CN-233</td>
+            <td class="role">HR Business Partner</td>
+            <td>Bologna</td>
+            <td><span class="tag">Servizi</span></td>
+            <td>Tempo determinato 12 mesi</td>
+          </tr>
+          <tr data-sector="industria">
+            <td class="code">CN-229</td>
+            <td class="role">Responsabile Qualità</td>
+            <td>Reggio Emilia</td>
+            <td><span class="tag">Industria</span></td>
+            <td>Tempo indeterminato</td>
+          </tr>
+          <tr data-sector="servizi">
+            <td class="code">CN-226</td>
+            <td class="role">Controller Finance</td>
+            <td>Bologna</td>
+            <td><span class="tag">Servizi</span></td>
+            <td>Tempo indeterminato</td>
+          </tr>
+          <tr data-sector="tech">
+            <td class="code">CN-221</td>
+            <td class="role">Backend Developer</td>
+            <td>Remoto</td>
+            <td><span class="tag">Tecnologia</span></td>
+            <td>Tempo indeterminato</td>
+          </tr>
+        </tbody>
+      </table>
+
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Candidatura spontanea</span>
+          <h2>Non trovi il ruolo giusto adesso?</h2>
+        </div>
+        <p class="desc">Inserisci il tuo profilo nel nostro archivio: verrà considerato per le ricerche future in linea con la tua esperienza.</p>
+      </div>
+      <form data-form>
+        <div class="form-grid">
+          <div class="field">
+            <label for="c-nome">Nome e cognome</label>
+            <input id="c-nome" name="nome" type="text" required>
+          </div>
+          <div class="field">
+            <label for="c-email">Email</label>
+            <input id="c-email" name="email" type="email" required>
+          </div>
+          <div class="field">
+            <label for="c-ruolo">Ruolo ricercato</label>
+            <input id="c-ruolo" name="ruolo" type="text" placeholder="Es. Project Manager">
+          </div>
+          <div class="field">
+            <label for="c-settore">Settore di provenienza</label>
+            <select id="c-settore" name="settore">
+              <option>Industria e manifattura</option>
+              <option>Retail e GDO</option>
+              <option>Servizi professionali</option>
+              <option>Tecnologia</option>
+              <option>Sanità e life science</option>
+              <option>Altro</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="c-cv">Link al CV (LinkedIn o Drive)</label>
+            <input id="c-cv" name="cv" type="url" placeholder="https://">
+          </div>
+          <div class="field full">
+            <label for="c-note">Presentati in poche righe</label>
+            <textarea id="c-note" name="note" placeholder="Esperienza, obiettivi, disponibilità..."></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary">Invia candidatura <span class="btn-arrow">→</span></button>
+        <p class="form-note">I tuoi dati saranno trattati in conformità al GDPR e utilizzati solo per finalità di selezione.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">CERNITA<span>Ricerca &amp; Selezione</span></a>
+        <p>Società di ricerca e selezione del personale. Affianchiamo aziende e candidati con un metodo rigoroso e trasparente.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sito</h4>
+        <ul>
+          <li><a href="chi-siamo.html">Chi siamo</a></li>
+          <li><a href="servizi.html">Servizi</a></li>
+          <li><a href="aziende.html">Per le aziende</a></li>
+          <li><a href="candidati.html">Per i candidati</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contatti</h4>
+        <ul>
+          <li>info@cernita.it</li>
+          <li>+39 051 000 0000</li>
+          <li>Via dell'Indipendenza, Bologna</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Seguici</h4>
+        <ul>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Cernita S.r.l. — P.IVA 00000000000</span>
+      <span>Privacy · Cookie · Note legali</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
